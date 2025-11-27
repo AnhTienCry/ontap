@@ -7,12 +7,26 @@
 function pick(obj, keys) {
     // TODO: Trả về object mới chỉ chứa các keys được chọn
     // pick({a:1, b:2, c:3}, ['a', 'c']) → {a:1, c:3}
+    const result = {};
+    for (let key of keys) {
+        if (key in obj) {
+            result[key] = obj[key];
+        }
+    }
+    return result;
 }
 
 // ===== 2. OMIT - Loại bỏ một số properties =====
 function omit(obj, keys) {
     // TODO: Trả về object mới không chứa các keys bị omit
     // omit({a:1, b:2, c:3}, ['b']) → {a:1, c:3}
+    const result = {};
+    for (let key in obj) {
+        if (!keys.includes(key)) {
+            result[key] = obj[key];
+        }
+    }
+    return result;
 }
 
 // ===== 3. GROUP BY - Nhóm array theo một key =====
@@ -20,6 +34,14 @@ function groupBy(arr, key) {
     // TODO: Nhóm objects theo giá trị của key
     // groupBy([{type:'a', val:1}, {type:'b', val:2}, {type:'a', val:3}], 'type')
     // → {a: [{type:'a', val:1}, {type:'a', val:3}], b: [{type:'b', val:2}]}
+    return arr.reduce(function(acc, item){
+        const groupKey = item[key];
+        if (!acc[groupKey]) {
+            acc[groupKey] = [];
+        }
+        acc[groupKey].push(item);
+        return acc;
+    }, {});
 }
 
 // ===== 4. FLATTEN - Làm phẳng mảng đa chiều =====

@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function allPositive(arr) {
     // TODO: Dùng every để kiểm tra tất cả > 0
+    return arr.every(function(item){
+        return item > 0;
+    });
 }
 
 // ===== TEST =====

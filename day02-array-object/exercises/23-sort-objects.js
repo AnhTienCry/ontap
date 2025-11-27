@@ -6,10 +6,20 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function sortByName(arr) {
     // TODO: Sắp xếp theo name (A-Z)
+    return arr.slice().sort(function(a, b){
+        if(a.name < b.name) return -1;
+        if(a.name > b.name) return 1;
+        return 0;
+    });
 }
 
 function sortByProperty(arr, key, order = 'asc') {
     // TODO: Sắp xếp theo key, order: 'asc' hoặc 'desc'
+    return arr.slice().sort(function(a, b){
+        if(a[key] < b[key]) return order === 'asc' ? -1 : 1;
+        if(a[key] > b[key]) return order === 'asc' ? 1 : -1;
+        return 0;
+    });
 }
 
 // ===== TEST =====

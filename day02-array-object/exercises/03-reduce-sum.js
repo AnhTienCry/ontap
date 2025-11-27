@@ -6,6 +6,12 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function sumArray(arr) {
     // TODO: Dùng reduce để tính tổng
+    return arr.reduce(function(accumulator, currentValue){
+        return accumulator + currentValue;
+    },0);
+    // Khởi tạo giá trị ban đầu của accumulator là 0
+    // Nếu mảng rỗng, trả về 0
+    //currentValue là phần tử hiện tại trong mảng khi duyệt
 }
 
 // ===== TEST =====

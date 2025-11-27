@@ -5,11 +5,16 @@
 
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function hasProperty(obj, key) {
-    // TODO: Kiểm tra obj có property key không
+    // TODO: Kiểm tra obj có property key không]
+    return obj.hasOwnProperty(key);
+
 }
 
 function hasAllProperties(obj, keys) {
     // TODO: Kiểm tra obj có TẤT CẢ các keys không
+    return keys.every(function(key){
+        return obj.hasOwnProperty(key);
+    });
 }
 
 // ===== TEST =====

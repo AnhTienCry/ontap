@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function sumByKey(arr, key) {
     // TODO: Dùng reduce để tính tổng giá trị của key
+    return arr.reduce(function(sum, item){
+        return sum + item[key];
+    }, 0);
 }
 
 // ===== TEST =====

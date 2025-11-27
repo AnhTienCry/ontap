@@ -5,10 +5,12 @@
 
 // ===== BUG 1: Map không trả về giá trị =====
 function doubleNumbers(arr) {
-    const result = arr.map(x => {
-        x * 2; // BUG: thiếu return
-    });
-    return result;
+    // const result = arr.map(x => {
+    //     x * 2; // BUG: thiếu return
+    // });
+    // return result;
+    return arr.map(x => x * 2);
+
 }
 
 console.log("Bug 1 - doubleNumbers([1,2,3]):", doubleNumbers([1,2,3])); 
@@ -17,7 +19,10 @@ console.log("Bug 1 - doubleNumbers([1,2,3]):", doubleNumbers([1,2,3]));
 
 // ===== BUG 2: Sort không đúng với số =====
 function sortNumbers(arr) {
-    return arr.sort(); // BUG: sort mặc định là string comparison
+    // return arr.sort(); // BUG: sort mặc định là string comparison
+    return arr.slice().sort(function(a, b){
+        return a - b;
+    });
 }
 
 console.log("Bug 2 - sortNumbers([10, 2, 5, 1]):", sortNumbers([10, 2, 5, 1])); 
@@ -26,7 +31,8 @@ console.log("Bug 2 - sortNumbers([10, 2, 5, 1]):", sortNumbers([10, 2, 5, 1]));
 
 // ===== BUG 3: Filter với object - so sánh sai =====
 function findAdults(users) {
-    return users.filter(user => user.age == '18'); // BUG: so sánh với string
+    // return users.filter(user => user.age == '18'); // BUG: so sánh với string
+    return users.filter(user => user.age >= 18);
 }
 
 const users = [
@@ -40,8 +46,12 @@ console.log("Bug 3 - findAdults (age >= 18):", findAdults(users));
 
 // ===== BUG 4: Reduce initial value thiếu =====
 function sumPrices(products) {
-    return products.reduce((total, product) => total + product.price);
+    // return products.reduce((total, product) => total + product.price);
     // BUG: thiếu initial value, sẽ lỗi nếu array rỗng
+    // return products.reduce((total, product) => total + product.price, 0);
+    return products.reduce(function(total, product){
+        return total + product.price;
+    }, 0);  
 }
 
 const products = [
@@ -55,9 +65,17 @@ console.log("Bug 4 - sumPrices:", sumPrices(products));
 
 // ===== BUG 5: Shallow copy với nested object =====
 function updateUserCity(user, newCity) {
-    const updated = {...user}; // Shallow copy
-    updated.address.city = newCity; // BUG: thay đổi nested object
-    return updated;
+    // const updated = {...user}; // Shallow copy
+    // updated.address.city = newCity; // BUG: thay đổi nested object
+    // return updated;
+    const updated = {
+        ...user,
+        address: {
+            ...user.address,
+            city: newCity
+        }
+    };
+    return updated;             
 }
 
 const originalUser = {

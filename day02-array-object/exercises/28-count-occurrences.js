@@ -7,6 +7,20 @@
 function countOccurrences(arr) {
     // TODO: Đếm số lần xuất hiện của mỗi phần tử
     // Trả về object {element: count}
+    const counts = {};
+    for (let i = 0; i < arr.length; i++) {
+        const item = arr[i];
+        if (counts[item]) {
+            counts[item]++;
+        } else {
+            counts[item] = 1;
+        }
+    }
+    return counts;
+    // const countOccurrences = arr => arr.reduce((acc, item) => {
+    //     acc[item] = (acc[item] || 0) + 1;
+    //     return acc;
+    // }, {});
 }
 
 // ===== TEST =====

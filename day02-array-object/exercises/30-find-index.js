@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function findIndexById(arr, id) {
     // TODO: Tìm index của object có id tương ứng
+    return arr.findIndex(function(item){
+        return item.id === id;
+    });
 }
 
 // ===== TEST =====

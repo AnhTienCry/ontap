@@ -6,6 +6,8 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function joinArray(arr, separator = ', ') {
     // TODO: Nối mảng thành chuỗi
+    return arr.join(separator);
+    //no se chuyen speparator thanh ', ' neu khong truyen tham so separator
 }
 
 // ===== TEST =====

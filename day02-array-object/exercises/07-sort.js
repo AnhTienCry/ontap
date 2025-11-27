@@ -6,10 +6,17 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function sortAsc(arr) {
     // TODO: Sắp xếp tăng dần (không thay đổi mảng gốc)
+    return [...arr].sort(function(a, b){
+        return a - b;
+    });
+    //[...arr] tạo một bản sao của mảng gốc để không thay đổi nó
 }
 
 function sortDesc(arr) {
     // TODO: Sắp xếp giảm dần (không thay đổi mảng gốc)
+    return [...arr].sort(function(a, b){
+        return b - a;
+    });
 }
 
 // ===== TEST =====

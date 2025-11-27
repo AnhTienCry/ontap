@@ -6,6 +6,8 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function getEntries(obj) {
     // TODO: Trả về mảng các cặp [key, value]
+    return Object.entries(obj);
+    //entries se tra ve mang chua cac mang con [key, value]
 }
 
 // ===== TEST =====

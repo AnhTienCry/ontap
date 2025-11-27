@@ -7,6 +7,9 @@
 function deleteKey(obj, key) {
     // TODO: Xóa key khỏi object và trả về object mới
     // Không làm thay đổi object gốc
+    const newObj = {...obj}; // clone object gốc
+    delete newObj[key];
+    return newObj;
 }
 
 // ===== TEST =====

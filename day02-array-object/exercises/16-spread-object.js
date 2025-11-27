@@ -6,6 +6,7 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function mergeObjects(obj1, obj2) {
     // TODO: Gộp 2 object bằng spread
+    return {...obj1, ...obj2};
 }
 
 // ===== TEST =====

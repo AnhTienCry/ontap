@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function hasNegative(arr) {
     // TODO: Dùng some để kiểm tra có số âm
+    return arr.some(function(item){
+        return item < 0;
+    });
 }
 
 // ===== TEST =====

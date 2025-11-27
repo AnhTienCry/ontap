@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function filterEven(arr) {
     // TODO: Dùng filter để lọc số chẵn
+    return arr.filter(function(item){
+        return item % 2 === 0;
+    });
 }
 
 // ===== TEST =====

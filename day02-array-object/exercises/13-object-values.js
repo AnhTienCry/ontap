@@ -6,6 +6,7 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function getValues(obj) {
     // TODO: Trả về mảng các values
+    return Object.values(obj);
 }
 
 // ===== TEST =====

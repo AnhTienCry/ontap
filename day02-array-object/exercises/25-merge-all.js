@@ -6,6 +6,8 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function mergeAll(...objects) {
     // TODO: Gộp tất cả objects thành một
+    return Object.assign({}, ...objects);
+    //...o
 }
 
 // ===== TEST =====

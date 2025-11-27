@@ -7,6 +7,9 @@
 function addKey(obj, key, value) {
     // TODO: Thêm key:value vào object và trả về object mới
     // Không làm thay đổi object gốc
+    const newObj = {...obj}; // clone object gốc
+    newObj[key] = value;
+    return newObj;
 }
 
 // ===== TEST =====

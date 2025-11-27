@@ -6,10 +6,16 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function filterByAge(users, minAge) {
     // TODO: Lọc users có age >= minAge
+    return users.filter(function(user){
+        return user.age >= minAge;
+    });
 }
 
 function filterByProperty(arr, key, value) {
     // TODO: Lọc objects có property key === value
+    return arr.filter(function(item){
+        return item[key] === value;
+    });
 }
 
 // ===== TEST =====

@@ -6,6 +6,7 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function splitString(str, separator = ' ') {
     // TODO: Tách chuỗi thành mảng
+    return str.split(separator);
 }
 
 // ===== TEST =====

@@ -6,6 +6,15 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function uniqueByKey(arr, key) {
     // TODO: Loại bỏ objects có key trùng, giữ lại phần tử đầu tiên
+    const seen = new Set();
+    return arr.filter(function(item){
+        if(seen.has(item[key])){
+            return false;
+        } else {
+            seen.add(item[key]);
+            return true;
+        }
+    });
 }
 
 // ===== TEST =====

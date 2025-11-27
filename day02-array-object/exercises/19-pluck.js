@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function pluck(arr, key) {
     // TODO: Map để lấy giá trị của key từ mỗi object
+    return arr.map(function(item){
+        return item[key];
+    });
 }
 
 // ===== TEST =====

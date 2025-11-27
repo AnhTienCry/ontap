@@ -6,6 +6,7 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function mergeArrays(arr1, arr2) {
     // TODO: Gộp 2 mảng bằng spread
+    return [...arr1, ...arr2];
 }
 
 // ===== TEST =====

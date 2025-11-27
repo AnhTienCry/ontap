@@ -6,6 +6,7 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function deepClone(obj) {
     // TODO: Clone sâu object bằng JSON.parse(JSON.stringify())
+    return JSON.parse(JSON.stringify(obj));
 }
 
 // ===== TEST =====

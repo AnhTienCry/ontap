@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function findById(arr, id) {
     // TODO: Tìm object có id tương ứng
+    return arr.find(function(item){
+        return item.id === id;
+    });
 }
 
 // ===== TEST =====

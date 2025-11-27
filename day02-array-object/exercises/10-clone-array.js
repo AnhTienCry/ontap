@@ -6,6 +6,7 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function cloneArray(arr) {
     // TODO: Clone mảng bằng spread operator
+    return [...arr];
 }
 
 // ===== TEST =====

@@ -6,6 +6,7 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function getKeys(obj) {
     // TODO: Trả về mảng các keys
+    return Object.keys(obj);
 }
 
 // ===== TEST =====

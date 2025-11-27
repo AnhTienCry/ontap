@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function findFirstGreaterThan5(arr) {
     // TODO: Dùng find để tìm số đầu tiên > 5
+    return arr.find(function(item){
+        return item > 5;
+    });
 }
 
 // ===== TEST =====

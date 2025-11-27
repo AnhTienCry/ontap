@@ -7,6 +7,18 @@
 function flattenObject(obj, prefix = '') {
     // TODO: Làm phẳng nested object
     // {a: {b: 1, c: 2}} → {'a.b': 1, 'a.c': 2}
+    let result = {};
+    for(let key in obj){
+        if(typeof obj[key] === 'object' && obj[key] !== null){
+            let flatObject = flattenObject(obj[key], prefix + key + '.');
+            for(let subKey in flatObject){
+                result[subKey] = flatObject[subKey];
+            }
+        } else {
+            result[prefix + key] = obj[key];
+        }
+    }
+    return result;
 }
 
 // ===== TEST =====

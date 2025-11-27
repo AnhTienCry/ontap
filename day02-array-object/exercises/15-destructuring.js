@@ -7,11 +7,16 @@
 function getFirstTwo(arr) {
     // TODO: Dùng destructuring lấy 2 phần tử đầu
     // Trả về object {first, second}
+    const [first, second] = arr;
+    return {first, second};
 }
 
 function getUserInfo(user) {
     // TODO: Dùng destructuring lấy name và age từ object user
     // Trả về string "Name: ..., Age: ..."
+    const {name, age, city} = user;
+    return `Name: ${name}, Age: ${age}, city ${city}` ;
+    //${name} chèn giá trị biến name vào chuỗi
 }
 
 // ===== TEST =====

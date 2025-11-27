@@ -6,6 +6,9 @@
 // ===== CODE CỦA BẠN Ở ĐÂY =====
 function doubleArray(arr) {
     // TODO: Dùng map để nhân đôi mỗi phần tử
+    return arr.map(function(item){
+        return item * 2;
+    });
 }
 
 // ===== TEST =====
